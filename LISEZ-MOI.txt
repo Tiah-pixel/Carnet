@@ -1,0 +1,58 @@
+MON CARNET ÉMOTIONNEL — version autonome
+==========================================
+
+Cette version fonctionne sans compte, sans abonnement et hors connexion.
+Toutes tes entrées restent sur ton appareil : rien n'est envoyé sur Internet.
+
+
+1. METTRE L'APPLICATION EN LIGNE (une seule fois, gratuit)
+-----------------------------------------------------------
+Sur un ordinateur :
+  a) Va sur https://app.netlify.com/drop
+  b) Glisse le dossier « mon-carnet-emotionnel » (ou le fichier .zip) dans la page.
+  c) Crée un compte gratuit pour « réclamer » le site, sinon il est supprimé
+     au bout de peu de temps.
+  d) Tu obtiens une adresse du type https://quelque-chose.netlify.app
+     (tu peux la renommer dans les réglages du site).
+
+L'adresse est publique, mais elle ne contient que l'application, vide.
+Les données de chaque personne restent sur son propre téléphone.
+
+
+2. L'INSTALLER SUR L'IPHONE
+---------------------------
+  a) Ouvre l'adresse dans Safari.
+  b) Touche le bouton Partager, puis « Sur l'écran d'accueil ».
+  c) Ouvre l'application depuis son icône au moins une fois avec Internet :
+     ensuite, elle fonctionne hors connexion.
+  Important : utilise toujours l'icône de l'écran d'accueil (pas Safari),
+  car c'est elle qui garde tes données.
+
+
+3. LA PARTAGER AVEC TA FAMILLE
+------------------------------
+Envoie simplement l'adresse. Chacun l'ajoute à son écran d'accueil et obtient
+son propre carnet, vide et privé. Personne ne voit les entrées des autres.
+
+
+4. TRANSFÉRER TES DONNÉES DEPUIS LA VERSION CLAUDE
+---------------------------------------------------
+  a) Dans la version Claude : ⋯ > Sauvegarde et données > Copier la sauvegarde
+     (ou Télécharger ma sauvegarde).
+  b) Dans la version autonome : ⋯ > Sauvegarde et données > Restaurer
+     (choisir le fichier, ou coller la sauvegarde).
+
+
+5. NE RIEN PERDRE
+-----------------
+Comme tout est sur le téléphone, fais une sauvegarde de temps en temps
+(⋯ > Sauvegarde et données > Télécharger ma sauvegarde) et garde le fichier
+dans Fichiers, iCloud Drive ou dans un courriel à toi-même.
+L'application te le rappelle si tu n'en as pas fait depuis deux semaines.
+Si tu supprimes l'icône de l'écran d'accueil, ses données sont effacées.
+
+
+6. SUR UN ORDINATEUR, SANS RIEN METTRE EN LIGNE
+------------------------------------------------
+Tu peux aussi ouvrir directement le fichier index.html dans ton navigateur.
+Les données restent alors dans ce navigateur, sur cet ordinateur.
